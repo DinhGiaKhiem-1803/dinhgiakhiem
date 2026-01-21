@@ -11,7 +11,7 @@
 </a>
 <hr>
 
-I'm a Computer Science student
+I'm a student majoring in information technology
 - **Java**, **Python**, **Web Development** 
 ## My Skills :computer:
 
